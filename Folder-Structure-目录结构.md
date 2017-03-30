@@ -1,3 +1,5 @@
+## 目录概况
+
 ```javascript
 .steamer -- steamer配置
 dist    -- 生产环境代码
@@ -39,4 +41,13 @@ tools  -- 构建工具
 |——————server.js -- 开发环境服务器
 |——————template.js -- 模板生产执行命令
 |——————webpack.base.js -- webpack核心配置，用户较少关注
+```
+
+## 更改生产环境目录
+
+默认设置将生产环境的代码，都成生到 `dist` 目录下，而目录下又再进一步划分为 `cdn` 和 `webserver`。如果你想使用其它的路径，你可以分别修改 `config/project.js` 里的如下配置：
+
+```javascript
+distCdn: "cdn",
+distWebserver: "webserver"
 ```
