@@ -34,8 +34,7 @@ config -- 项目配置
 |      |
 |      |
 tools  -- 构建工具
-|      |
-|——————sprite-template -- 用于合图生成样式的模板
+|
 |——————template -- 项目开发模板
 |——————script.js -- 开发和生产环境的执行命令
 |——————server.js -- 开发环境服务器
