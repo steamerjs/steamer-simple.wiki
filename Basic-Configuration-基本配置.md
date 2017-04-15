@@ -2,10 +2,12 @@
 
 ## steamer.config.js
 
-* `webserver`  html的链接
-* `cdn`  cdn的链接
-* `port`  开发环境服务器端口
-* `route` 开发环境访问的路径
+* `webserver`  [Required] [String] html的链接
+* `cdn`  [Required] [String] cdn的链接
+* `cssCdn`  [Required] [String] css cdn的链接，默认值为 `cdn` 的值
+* `imgCdn`  [Required] [String] image cdn的链接，默认值为 `cdn` 的值
+* `port`  [Required] [String|Integer] 开发环境服务器端口
+* `route` [Required] [String|Array] 开发环境访问的路径
 
 ## project.js
 
