@@ -6,6 +6,7 @@
 import Lib from 'page/index/components/nav';
 ```
 
+
 ## `CSS` 文件内的资源引用
 
 `css` 既可以遵循 `webpack` 自身的 `resolve` 配置，也可以在相关的样式 `loader` 里对搜索路径进行重写（详请各个样式 `loader` 的文档），比如 `less-loader` 会有这样的参数配置：
@@ -24,6 +25,7 @@ options: {
 ```css
 @import "~btn.less"; 
 ```
+
 
 ## `HTML` 文件内的资源引用
 
