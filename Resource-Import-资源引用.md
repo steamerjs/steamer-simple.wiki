@@ -49,7 +49,7 @@ entry: {
 }
 ```
 
-这些可以匹配的 `entry` 名，`html-res-webpack-plugin` 都会帮你在命令行中打印出来，方便你进行匹配：
+这些可以匹配的 `entry` 名，`html-res-webpack-plugin` 都会帮你在命令行中打印出来，方便你进行匹配。更多的 `html` 文件资源引用，可参考[插件文档](https://github.com/lcxfs1991/html-res-webpack-plugin)。
 
 ```javascript
 html-res-webapck-plugin:
