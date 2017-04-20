@@ -25,3 +25,38 @@ options: {
 @import "~btn.less"; 
 ```
 
+## `HTML` 文件内的资源引用
+
+`html` 文件主要用于 `css` 和 `js` 资源的最终引用。此处借助了插件[html-res-webpack-plugin](https://github.com/lcxfs1991/html-res-webpack-plugin)，采取匹配的方式，将 `webpack` 生成的资源替换到 `html` 文件中，如下：
+
+```html
+<html lang="zh">
+<head>
+    <link crossorigin rel="stylesheet" href="js/index">
+</head>
+<body>
+    <script crossorigin src="js/index"></script>
+</body>
+</html>
+
+```
+
+`js/index` 是指 `webpack` 的 `entry` 配置中的 `key` 值，如：
+
+```
+entry: {
+    'js/index': ['project/path/src/page/index']
+}
+```
+
+这些可以匹配的 `entry` 名，`html-res-webpack-plugin` 都会帮你在命令行中打印出来，方便你进行匹配：
+
+```javascript
+html-res-webapck-plugin:
+assets used like:
+<link rel="stylesheet" href="js/index">
+<script src="js/index"></script>
+chunk1: js/index
+chunk2: libs/jquery
+chunk3: libs/zepto
+```
