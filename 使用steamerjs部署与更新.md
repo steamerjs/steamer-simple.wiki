@@ -1,5 +1,8 @@
 ## 安装 steamerjs 和脚手架管理插件
 
+* [steamerjs](https://github.com/SteamerTeam/steamerjs)
+* [steamer-plugin-kit](https://github.com/SteamerTeam/steamer-plugin-kit)
+
 ```javascript
 npm i -g steamerjs steamer-plugin-kit
 ```
